@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'RingTomography.odd_all_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RingTomography.decode2_odd' depends on axioms: [propext, Quot.sound]
+'RingTomography.odd_unique' depends on axioms: [propext, Quot.sound]
+'RingTomography.even_ambiguous' depends on axioms: [propext, Quot.sound]
+'RingTomography.calibrated_unique' depends on axioms: [propext, Quot.sound]
+'RingTomography.odd_noise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RingTomography.odd_bound_attained' depends on axioms: [propext, Quot.sound]
+[4, 6, 10]
+[8, 9, 6, 5]
+[8, 9, 6, 5]
